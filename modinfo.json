@@ -1,0 +1,23 @@
+{
+	"name": "TD_Cosmetix [Enhanced]",
+	"description": "A collection of clothing, armour, warpaints and miscellaneous cosmetic items\r\n[list]\r\n[*]Includes bandage pieces as armour and accessory as needed.  \r\n[*]A few warpaints.  (I take requests, and most of these are past requests)\r\n[*]A set of full plate harness based on 16th Century continental styles.\r\n[*]Some miscellaneous items like hats, skirts, etc will appear.  Including some lace conversions of base game silk.  Jewelry and piercings are mostly requested items.  Some of these are inserted into NPC equipment tables.  Sorry not sorry.\r\n[*]Fantasy blinged versions of weapons from my Realistic Weapons mod, some extras in here, some missing in here\r\n[/list]\r\n \r\n\r\nDiscord https://discord.gg/h45bTeqNRs\r\n\r\nThanks to Tuka and Slug for various assets, and to various people who have provided inspiration.  Thanks to Whiskey and Totchinuko for having APIs to use their accessory systems.  Also, heaps of thanks to all those who have helped out over the (checks notes, damn) years.  Mostly from the modding community. Bain has directed me towards solutions more often than he realizes. Xevyr I swear does most of everyone's coding.  But that might just be the view of coding that needs help.  It's still welcome and an impressive body of work.  And many others.  And especially Juvilia for help with the &^&#$%$ing APEX thing.\r\n\r\nAccessories based on Whiskey's accessory system, big thanks to Whiskey for creating it, and letting others use it.  Accessory mod here https://steamcommunity.com/sharedfiles/filedetails/?id=2098700751\r\nWhiskey's Discord https://discord.gg/tAJZAjq\r\n\r\nSimilarly, the ribbons, nipples, etc are intended for use with ToT! Custom or similar mods.  They won't on their own be useful.  See https://steamcommunity.com/sharedfiles/filedetails/?id=2886779102\r\n\r\nAlso incorporates the Devious Desires Accessory API (which in turn depends on Whiskey's) to not conflict with their slots and possible (WIP) use some restraint tags for stump bandages.  See https://steamcommunity.com/sharedfiles/filedetails/?id=2300463941 for that mod, although it is not needed to be compatible, but will add immersion if I can get stump restraint working.\r\n\r\nOn mod load order.  To make this able to use ToT!Custom better, it uses the API.  As far as I know, the order vs ToT Custom shouldn't matter.  With the Accesory wardrobe API, the game will use the API from the lowest/latest loading mod.  If you know which API version each has, then the latest API version last.\r\n\r\nOphirian Plate Harness is (C) Countermarch on Fab Store.  Modifications to fit the Conan body are mine.  It did look a lot better fitting a human physique. \r\n\r\nThis mod is for Enhanced - Legacy edition here https://steamcommunity.com/sharedfiles/filedetails/?id=3569083813\r\n",
+	"changeNote": "Reincorporating ToT Custom API - mostly just allowing selecting the mod in Custom views, but also adding back in moveable accessory data\r\nCleaning up some icon referencing with layers",
+	"author": "Tiktaalik Dreaming Industries",
+	"authorUrl": "",
+	"versionMajor": 2,
+	"versionMinor": 0,
+	"versionBuild": 2608020,
+	"bRequiresLoadOnStartup": false,
+	"steamPublishedFileId": "3569083813",
+	"steamTestLivePublishedFileId": "",
+	"steamWorkshopFileIds":
+	{
+		"mainClient": "3729986755"
+	},
+	"steamVisibility": 0,
+	"folderName": "TD_Cloth_and_Armour",
+	"devkitRevisionNumber": 1001,
+	"devkitSnapshotId": 0,
+	"fileSize": 345336000,
+	"minimumVersion": "Enhanced"
+}
